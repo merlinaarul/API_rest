@@ -1,0 +1,14 @@
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Build output and local IDE files
+**/target/
+**/.idea/
+**/.vscode/
+*.iml
+*.class
+*.log
+.DS_Store
