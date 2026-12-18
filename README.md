@@ -1,4 +1,4 @@
-# Ticket Management REST API
+## Spring Boot REST API
 
 An academic group project developed at **Sup Galilée** as part of the DDAW course (RESTful web application development). The backend models a ticket and project tracking system, with Java controllers exposing operations for managing work items and their relationships.
 
